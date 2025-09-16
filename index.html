@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RDL Caça Vazamentos — Detecção de Vazamentos em São Paulo</title>
+  <meta name="description" content="Detecção de vazamentos em São Paulo e região. Atendimento rápido, layout fluído v3.5, garantia de 90 dias, equipamentos modernos.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><a href="#home"><img src="assets/logo.svg" alt="RDL Caça Vazamentos"></a></div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="btn-cta">Orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-left container">
+        <h1>DETECÇÃO DE VAZAMENTOS<br>EM SÃO PAULO</h1>
+        <p>Serviços especializados em manutenção hidráulica residencial e comercial.</p>
+        <div class="cta-group">
+          <a href="https://wa.me/551169695591" class="btn-whatsapp">Peça um orçamento grátis</a>
+          <a href="#contato" class="btn-cta">Solicitar orçamento</a>
+        </div>
+        <div class="card-row">
+          <div class="card" style="padding:10px;"><strong>Atendimento rápido</strong><div style="color:var(--muted)">Visitas em até 24h</div></div>
+          <div class="card" style="padding:10px;"><strong>Garantia 90 dias</strong><div style="color:var(--muted)">Serviços garantidos</div></div>
+          <div class="card" style="padding:10px;"><strong>Equipamentos modernos</strong><div style="color:var(--muted)">Medição sem quebra</div></div>
+        </div>
+      </div>
+      <div class="container">
+        <img src="assets/hero.jpg" alt="Equipe RDL em ação">
+      </div>
+    </section>
+
+    <section id="servicos" class="services container">
+      <div class="service">
+        <img src="assets/svc1.jpg" alt="Caça Vazamentos">
+        <h3>Manutenção Hidráulica</h3>
+        <p>Reparos e manutenção preventiva em redes hidráulicas.</p>
+      </div>
+      <div class="service">
+        <img src="assets/svc2.jpg" alt="Hidráulica">
+        <h3>Manutenção em Empresas</h3>
+        <p>Atendimento corporativo com equipe especializada.</p>
+      </div>
+      <div class="service">
+        <img src="assets/svc3.jpg" alt="Reparos">
+        <h3>Conserto de Vazamentos</h3>
+        <p>Localizamos e reparamos vazamentos com mínimo de intervenção.</p>
+      </div>
+    </section>
+
+    <section class="quick-quote container">
+      <div>
+        <h2>ORÇAMENTO RÁPIDO</h2>
+        <p>Peça um orçamento</p>
+        <div class="card" style="display:flex;gap:12px;align-items:center">
+          <img src="assets/gal1.jpg" style="width:76px;height:76px;border-radius:8px;object-fit:cover">
+          <div>
+            <strong>Lobato Rodson</strong><div style="color:var(--muted)">Responsável técnico</div>
+          </div>
+        </div>
+      </div>
+      <form class="form" onsubmit="event.preventDefault(); window.open('https://wa.me/551169695591?text=' + encodeURIComponent('Olá, gostaria de solicitar um orçamento. Nome: '+(this.nome?.value||'')+' - Tel: '+(this.telefone?.value||'')) )">
+        <input name="nome" placeholder="Nome" required>
+        <input name="email" placeholder="E-mail">
+        <input name="telefone" placeholder="Telefone/WhatsApp" required>
+        <textarea name="mensagem" rows="4" placeholder="Descreva o problema (opcional)"></textarea>
+        <button class="submit" type="submit">Solicitar orçamento</button>
+      </form>
+    </section>
+
+    <section id="portfolio" class="section alt-red container">
+      <h2>Portfólio</h2>
+      <div class="gallery">
+        <img src="assets/gal1.jpg" alt="gal1">
+        <img src="assets/gal2.jpg" alt="gal2">
+        <img src="assets/gal3.jpg" alt="gal3">
+        <img src="assets/gal4.jpg" alt="gal4">
+      </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials container">
+      <h2>DEPOIMENTOS</h2>
+      <blockquote>"Serviço excelente e rápido, resolvi o vazamento em minha casa em tempo recorde. Recomendo!"</blockquote>
+      <blockquote>"Equipe profissional e preço justo."</blockquote>
+    </section>
+
+    <section id="faq" class="faq container">
+      <h2>Perguntas Frequentes</h2>
+      <div class="faq-item">
+        <div class="faq-question">Precisa quebrar parede para achar vazamento?</div>
+        <div class="faq-answer">Não! Utilizamos equipamentos modernos que evitam a quebra desnecessária.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Qual a garantia do serviço?</div>
+        <div class="faq-answer">Oferecemos 90 dias de garantia em todos os serviços realizados.</div>
+      </div>
+    </section>
+
+    <section id="contato" class="section container">
+      <h2>Contato</h2>
+      <p>📍 Rua Albergati Capacelli, 757 - São Paulo/SP<br>📞 <a href="https://wa.me/551169695591">+55 (11) 6969-5591</a><br>✉️ <a href="mailto:lobato.rodson2@gmail.com">lobato.rodson2@gmail.com</a></p>
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=Rua%20Albergati%20Capacelli%20757%20São%20Paulo&output=embed"></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 RDL Caça Vazamentos — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
